@@ -1,0 +1,4 @@
+# 语言统计把它当文档而不是代码
+*.md linguist-documentation
+*.txt linguist-documentation
+assets/* linguist-documentation

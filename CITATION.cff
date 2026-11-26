@@ -1,0 +1,14 @@
+# 引用信息
+
+```bibtex
+@misc{deepseek-armor-v2,
+  author       = {Leechuihui},
+  title        = {DeepSeek Armor v2: an answer contract against mid-answer self-recantation},
+  year         = {2026},
+  publisher    = {GitHub},
+  howpublished = {\url{https://github.com/Leechuihui/deepseek-armor}},
+  note         = {Prompt rule set for DeepSeek V3 / V3.1 / V3.2 / R1 / V4}
+}
+```
+
+引用格式随意，注明仓库地址与版本号即可。
