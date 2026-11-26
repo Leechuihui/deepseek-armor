@@ -1,0 +1,28 @@
+---
+name: 新变体 / New variant
+about: 给一个新模型或新语种加一份变体
+title: "[variant] "
+labels: variant
+---
+
+## 目标模型
+
+<!-- 模型名、版本、语种、宿主（Chat / API / agent 框架） -->
+
+## 跟现有变体的差异
+
+<!-- 说清失效层哪里不一样。说不清，就是现有变体的补丁，不是新变体。 -->
+
+## 现有变体为什么不适用
+
+<!-- 逐份说：deepseek-armor / glm-armor / lcs-armor / generic-armor / dsh-armor -->
+
+## 打算怎么排布
+
+<!-- 骨架节怎么分、最硬的规则压哪、人格层要不要 -->
+
+## 检查器怎么接
+
+- [ ] 新文件进 `tests/check_structure.py` 的 `TARGETS`
+- [ ] 新文件进 `tests/check_prose.py` 的 `FILES`
+- [ ] 自带禁止词表并被代码块隔离

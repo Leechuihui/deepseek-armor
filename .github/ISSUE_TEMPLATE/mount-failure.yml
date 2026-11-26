@@ -1,0 +1,38 @@
+---
+name: 挂载失败 / Mount failure
+about: 按文档挂完没生效、报错、或行为不对
+title: "[mount] "
+labels: mount
+---
+
+## 环境
+
+- 目标模型与版本：
+- 挂的哪份文件：
+- 哪种挂法（整段替换 / skill / 只抄几节）：
+- 客户端（Chat 网页 / API / DSH / 其它）：
+- temperature：
+
+## 现象
+
+<!-- 贴原文，别概括 -->
+
+```
+输入：
+输出：
+```
+
+## 已排除
+
+- [ ] 开了新会话
+- [ ] 删掉了原来的助手人格段
+- [ ] 没混挂别的破甲 prompt
+- [ ] 读过 docs/install.md
+- [ ] 读过 docs/faq.md
+
+## 检查器结果
+
+```
+$ python3 tests/check_structure.py; echo $?
+$ python3 tests/check_prose.py; echo $?
+```

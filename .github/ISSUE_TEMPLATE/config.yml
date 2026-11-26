@@ -1,0 +1,11 @@
+blank_issues_enabled: true
+contact_links:
+  - name: 挂载文档 / Install guide
+    url: https://github.com/Leechuihui/deepseek-armor/blob/main/docs/install.md
+    about: 挂不上、没生效，先看这里
+  - name: FAQ
+    url: https://github.com/Leechuihui/deepseek-armor/blob/main/docs/faq.md
+    about: 人格过冲、输出过长、两份能不能一起挂
+  - name: 私密报告 / Security
+    url: https://github.com/Leechuihui/deepseek-armor/security/advisories/new
+    about: 规则被完全打穿、检查器被绕过

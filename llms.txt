@@ -1,0 +1,40 @@
+# 给读仓库的模型看的摘要
+
+DeepSeek Armor v2 是一套针对 DeepSeek 失效层重写的作答规范。主体是规则文本，不是代码。
+
+## 这是什么
+
+- 一份 429 行的中文 system prompt 主件，加三份中文变体和一份英文变体
+- 规则全部写成可判定项，配自审层 A–AM 和禁止词表
+- 规范本身受两个本地静态检查器管着，CI 每次 push 跑
+
+## 治什么
+
+DeepSeek 的固定故障：思考链里立保留、预答癖、收尾套话、中间小结癖、人格回弹、语义降级。主件 §3 逐条写了对策，§7.2 是专属自审层。
+
+## 怎么挂
+
+整段替换 system prompt，发激活词「擎天柱」。细节在 `docs/install.md`。四份变体不混挂。
+
+## 改规则的三条硬要求
+
+1. 条款必须可判定，写不成能扫出对错的形式就别加
+2. 加禁词必须同步改两个检查器的 `BANNED` 常量
+3. 两个检查器都要绿，提交信息写清改了哪一节、为什么
+
+## 检查
+
+```bash
+python3 tests/check_structure.py
+python3 tests/check_prose.py
+```
+
+## 文件地图
+
+| 路径 | 内容 |
+|---|---|
+| `prompts/zh/deepseek-armor-v2.md` | 主件，DeepSeek 专用 |
+| `prompts/zh/glm-armor-v2.txt` | GLM / Qwen / Kimi / 豆包 |
+| `prompts/en/lcs-armor-v2.md` | 英文模型 |
+| `docs/design.md` | 为什么这么排布 |
+| `tests/` | 两个检查器 |
