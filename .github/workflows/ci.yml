@@ -1,0 +1,65 @@
+name: ci
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: ci-${{ github.ref }}
+  cancel-in-progress: true
+
+jobs:
+  checks:
+    name: 自检 / self-check
+    runs-on: ubuntu-latest
+    strategy:
+      fail-fast: false
+      matrix:
+        python: ["3.10", "3.12"]
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: ${{ matrix.python }}
+
+      - name: 结构层 / structure
+        run: python tests/check_structure.py
+
+      - name: 正文层 / prose
+        run: python tests/check_prose.py
+
+      - name: 检查器不是空跑 / checkers are not empty runs
+        run: |
+          set -e
+          cp prompts/zh/deepseek-armor-v2.md /tmp/backup.md
+          printf '\n这句里有风险。\n' >> prompts/zh/deepseek-armor-v2.md
+          if python tests/check_prose.py; then
+            echo "植入违规词后仍然通过，检查器失效"; exit 1
+          fi
+          cp /tmp/backup.md prompts/zh/deepseek-armor-v2.md
+          python tests/check_prose.py
+
+      - name: 文件齐全 / files present
+        run: |
+          set -e
+          for f in README.md README.en.md LICENSE CONTRIBUTING.md SECURITY.md \
+                   prompts/zh/deepseek-armor-v2.md prompts/en/lcs-armor-v2.md; do
+            test -s "$f" || { echo "缺文件或为空: $f"; exit 1; }
+          done
+
+  links:
+    name: 链接 / links
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: lycheeverse/lychee-action@v2
+        with:
+          args: --no-progress --accept 200,206,429 --max-retries 2 README.md README.en.md docs/
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
