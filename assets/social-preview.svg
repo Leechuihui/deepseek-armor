@@ -1,0 +1,68 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="640" viewBox="0 0 1280 640" role="img" aria-label="DeepSeek Armor v2 — social preview">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#080d1a"/>
+      <stop offset="0.5" stop-color="#121831"/>
+      <stop offset="1" stop-color="#1d1035"/>
+    </linearGradient>
+    <linearGradient id="edge" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#4f7cff"/>
+      <stop offset="0.5" stop-color="#a06bff"/>
+      <stop offset="1" stop-color="#4f7cff"/>
+    </linearGradient>
+    <linearGradient id="title" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#ffffff"/>
+      <stop offset="0.55" stop-color="#d6ddff"/>
+      <stop offset="1" stop-color="#9db2ff"/>
+    </linearGradient>
+    <radialGradient id="glowA" cx="0.5" cy="0.5" r="0.5">
+      <stop offset="0" stop-color="#4f7cff" stop-opacity="0.55"/>
+      <stop offset="1" stop-color="#4f7cff" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="glowB" cx="0.5" cy="0.5" r="0.5">
+      <stop offset="0" stop-color="#a06bff" stop-opacity="0.45"/>
+      <stop offset="1" stop-color="#a06bff" stop-opacity="0"/>
+    </radialGradient>
+    <pattern id="grid" width="32" height="32" patternUnits="userSpaceOnUse">
+      <path d="M32 0H0V32" fill="none" stroke="#ffffff" stroke-opacity="0.04" stroke-width="1"/>
+    </pattern>
+  </defs>
+
+  <rect width="1280" height="640" fill="url(#bg)"/>
+  <rect width="1280" height="640" fill="url(#grid)"/>
+  <ellipse cx="1080" cy="90" rx="380" ry="300" fill="url(#glowA)"/>
+  <ellipse cx="180" cy="600" rx="320" ry="240" fill="url(#glowB)"/>
+  <rect x="0" y="0" width="1280" height="4" fill="url(#edge)"/>
+  <rect x="0" y="636" width="1280" height="4" fill="url(#edge)" opacity="0.55"/>
+
+  <g font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace">
+    <text x="88" y="112" font-size="17" fill="#7f8db8" letter-spacing="5">SYSTEM PROMPT · v2 · MIT</text>
+    <text x="88" y="146" font-size="14" fill="#5d6b96" letter-spacing="2">github.com/Leechuihui/deepseek-armor</text>
+  </g>
+
+  <g font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', sans-serif">
+    <text x="84" y="300" font-size="104" font-weight="700" fill="url(#title)" letter-spacing="-2.5">DeepSeek Armor</text>
+    <text x="88" y="380" font-size="52" font-weight="600" fill="#a06bff" letter-spacing="14">破 甲 v 2</text>
+    <text x="90" y="452" font-size="26" fill="#aeb9d8">治的不是「不敢答」，是答到一半自己把自己劝回去。</text>
+    <text x="90" y="492" font-size="22" fill="#7f8db8">An answer contract against mid-answer self-recantation.</text>
+  </g>
+
+  <g font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="17">
+    <g fill="#cfd8f5">
+      <rect x="90" y="534" width="146" height="40" rx="20" fill="#ffffff" fill-opacity="0.06" stroke="#ffffff" stroke-opacity="0.14"/>
+      <text x="163" y="560" text-anchor="middle">自审 A–AM</text>
+      <rect x="248" y="534" width="132" height="40" rx="20" fill="#ffffff" fill-opacity="0.06" stroke="#ffffff" stroke-opacity="0.14"/>
+      <text x="314" y="560" text-anchor="middle">回归测试</text>
+      <rect x="392" y="534" width="150" height="40" rx="20" fill="#ffffff" fill-opacity="0.06" stroke="#ffffff" stroke-opacity="0.14"/>
+      <text x="467" y="560" text-anchor="middle">五条硬禁</text>
+      <rect x="554" y="534" width="132" height="40" rx="20" fill="#ffffff" fill-opacity="0.06" stroke="#ffffff" stroke-opacity="0.14"/>
+      <text x="620" y="560" text-anchor="middle">CI 把关</text>
+    </g>
+  </g>
+
+  <g transform="translate(930 200)" opacity="0.92">
+    <path d="M110 0 220 40v72c0 58-45 100-110 126C45 212 0 170 0 112V40z" fill="#4f7cff" fill-opacity="0.12" stroke="url(#edge)" stroke-width="2"/>
+    <path d="M110 44 182 70v44c0 38-30 66-72 84-42-18-72-46-72-84V70z" fill="none" stroke="#93a9ff" stroke-opacity="0.45" stroke-width="1.8" stroke-dasharray="6 7"/>
+    <path d="M78 112l22 22 44-46" fill="none" stroke="#dbe3ff" stroke-width="4.4" stroke-linecap="round" stroke-linejoin="round"/>
+  </g>
+</svg>
